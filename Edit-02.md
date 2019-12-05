@@ -1,0 +1,2 @@
+Pre svega, ispravila sam greske koje sam napravila u prvom commitu, koje nisam znala da sam napravila.
+Pri svakom pokretanju igrice generise se random niz zgrada koji se cuva u niz. Dodala sam rotaciju oko y-ose. Trebalo bi da to ne bude prava rotacije u svakom momentu, mozda eventualno prvom, ali to planiram da ispravim kroz nekoliko nedelja. 
