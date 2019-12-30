@@ -1,0 +1,2 @@
+Refaktorisala sam kod. Obrisala sam nepotrebne promenljive i tajmere. Izdvojila sam neke delove koda u zasebne funkcije.
+Cika sada skace dovoljno daleko, i pada kada treba. Sledeći komit: tekstura i osvetljenje.
