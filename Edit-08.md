@@ -1,0 +1,1 @@
+Dodala jos dve teksture zgrada koje se random generisu. Promenila boju cike. Komentarisala kod korak po korak. Azurirala readme koji sluzi za kontrole.Ukoliko bude bilo promena, zavrsicu sutra, ovo bi trebalo da je kraj proj ekta.
