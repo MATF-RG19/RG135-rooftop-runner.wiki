@@ -1,0 +1,1 @@
+Popravila sam osvetljenje, pomerila kameru. Velika promena: Dodala sam teksture. Sledeci komit: popraviti projekat da izgleda estetski bolje.
